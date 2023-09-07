@@ -4,7 +4,7 @@ import os
 #, "občan", "notebook", "Švýcarsko", "příkop", "škarpa", "patník", "bublina", "okno", "list", "oko", "tužka"
 word_list = ["auto"]
 word = random.choice(word_list)
-lives = 7
+lives = 10
 guessed_letters = set()
 print("Délka slova je: ", len(word))
 
