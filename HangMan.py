@@ -2,7 +2,7 @@ import random
 import os
 
 
-word_list = ["auto", "občan", "notebook", "Švýcarsko", "příkop", "škarpa", "patník", "bublina", "okno", "list", "oko", "tužka"]
+word_list = ["auto", "občan", "notebook", "švýcarsko", "příkop", "škarpa", "patník", "bublina", "okno", "list", "oko", "tužka"]
 word = random.choice(word_list)
 lives = 7
 guessed_letters = set()
