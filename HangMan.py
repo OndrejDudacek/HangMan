@@ -20,8 +20,7 @@ while True:
         else:
             print("_", end=" ")
     if len(guessed_letters) == len(word):
-        print()
-        print("Vyhrál jsi!")
+        print("\nVyhrál jsi!")
         input()
         break
     print()
